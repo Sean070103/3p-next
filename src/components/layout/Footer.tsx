@@ -70,7 +70,7 @@ export default function Footer() {
               {[
                 { href: "https://x.com/lupinxbt", label: "3P on X", Icon: TwitterIcon },
                 { href: "https://www.linkedin.com/in/ljmagboo/", label: "LinkedIn", Icon: LinkedinIcon },
-                { href: "https://t.me/lupinxbt", label: "Telegram", Icon: TelegramIcon },
+                { href: "https://t.me/lupin_xbt", label: "Telegram", Icon: TelegramIcon },
               ].map(({ href, label, Icon }) => (
                 <a
                   key={href}
